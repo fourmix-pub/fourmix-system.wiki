@@ -22,5 +22,23 @@ Welcome to the fourmix-system wiki!
 1.  composerのインストール、完了するまで待つ。
      -  `$ composer install` 
 
-1. .env.example をコピーし、.envファイルを作成、編集。
+1. .env.example をコピーし、.envファイルを作成、編集。その他環境を整える。
      -  `$ cp .env.example .env`
+     -  `$ vim .env`
+
+     >DB_DATABASE=fourmix-log
+
+     >DB_USERNAME=root
+
+     >DB_PASSWORD=123456
+
+     -  `$ php artisan key:generate` 
+     -  `$ php artisan migrate` 
+
+1. Nodeのインストール
+     -  参考サイト：https://laravel.com/docs/5.3/elixir#installation
+※リンク先英語
+
+     -  `$ npm install --global gulp-cli`
+     -  `$ npm install --no-bin-links`
+
