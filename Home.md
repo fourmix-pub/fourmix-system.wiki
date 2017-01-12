@@ -16,7 +16,7 @@ Welcome to the fourmix-system wiki!
 
 1. vagrant up する。
 
-
+--
 
 ### ◇ サーバ立ち上げまで
 1. gitからローカルのsourceフォルダにclone。
