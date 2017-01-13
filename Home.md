@@ -1,5 +1,3 @@
-Welcome to the fourmix-system wiki!
-
 ## ★環境設定
 ### ◇ vagrant設定
 1. 172.16.14.44\project\Fourmixシステム\開発環境へ移動。
